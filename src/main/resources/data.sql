@@ -1,0 +1,5 @@
+INSERT INTO CLIENTS (FIRST_NAME, LAST_NAME, EMAIL)
+VALUES ('Théo', 'Wolff', 'theo@gmail.com');
+
+INSERT INTO CLIENTS (FIRST_NAME, LAST_NAME, EMAIL)
+VALUES ('L', 'C', 'l@gmail.com');
